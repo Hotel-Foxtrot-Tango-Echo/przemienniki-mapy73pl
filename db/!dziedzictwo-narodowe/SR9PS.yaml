@@ -8,23 +8,23 @@ x:
         f: 439.25
         t:
           - c: "67.0"
-      h: "50057068551"
+      h: "50058092523"
       t: da
       s: "4"
       p: 15
       u: []
       d: ""
-      a: nieznana
-      i: 9
+      a: SIRIO SPO-420-8
+      i: 8.15
 h:
-  "50057068551":
+  "50058092523":
     x:
       - 70cm: 0
-    p: Pszów
+    p: budynek MOK w Pszowie
     e: 302
     g: 25
-    a: 50.039285
-    o: 18.400512
+    a: 50.04053
+    o: 18.39523
 o:
   - SP9DVQ
 page: https://mapy73.pl/repeater/SR9PS
