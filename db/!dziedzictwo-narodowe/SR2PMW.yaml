@@ -1,0 +1,29 @@
+h:
+  "54581004167":
+    a: 54.5625
+    o: 18.541667
+    p: Gdynia
+    e: 60
+    g: 20
+    x:
+      - 23cm: 0
+x:
+  23cm:
+    - h: "54581004167"
+      u:
+        - https://sp2pmw.opx.pl/
+      d: ""
+      p: 10
+      t: a
+      s: "3"
+      tx:
+        f: 1278.25
+      rx:
+        f: 1298.25
+        t:
+          - c: "94.8"
+      a: Nieznana
+      i: 11.7
+o:
+  - SP2PMW
+page: https://mapy73.pl/repeater/SR2PMW
