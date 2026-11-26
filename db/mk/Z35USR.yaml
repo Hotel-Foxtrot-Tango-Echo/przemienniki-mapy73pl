@@ -20,12 +20,10 @@ x:
       rx:
         f: 433
         t:
-          - f: "1"
+          - f: "12"
       a: nieznana
       i: 9
       e1:
         - 294
-      e2:
-        - 2949
 o: []
 page: https://mapy73.pl/repeater/Z35USR

@@ -14,20 +14,20 @@ x:
       d: ""
       p: 1
       t: e
-      s: "6"
+      s: "4"
       tx:
         f: 145.0125
       rx:
         f: 145.6125
         t:
           - f: "1"
+      a: nieznana
+      i: 6.5
       e1:
         - 294
       e2:
         - 2948
         - 2949
         - 2941
-      a: nieznana
-      i: 6.5
 o: []
 page: https://mapy73.pl/repeater/Z35VPP
