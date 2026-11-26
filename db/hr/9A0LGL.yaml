@@ -1,0 +1,27 @@
+h:
+  "45397045941":
+    a: 45.381339
+    o: 16.120409
+    p: Glina
+    e: 0
+    g: 20
+    x:
+      - 2m: 0
+x:
+  2m:
+    - h: "45397045941"
+      u: []
+      d: ""
+      p: 5
+      t: e
+      s: "4"
+      a: nieznana
+      i: 6.5
+      tx:
+        f: 145
+      rx:
+        f: 145
+        t:
+          - f: "1"
+o: []
+page: https://mapy73.pl/repeater/9A0LGL
