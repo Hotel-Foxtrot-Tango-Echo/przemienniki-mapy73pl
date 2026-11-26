@@ -1,0 +1,31 @@
+h:
+  "35297073679":
+    a: 35.27212
+    o: 25.61679
+    p: Agios Nikolaos
+    e: 0
+    g: 20
+    x:
+      - 70cm: 0
+x:
+  70cm:
+    - h: "35297073679"
+      u: []
+      d: ""
+      p: 10
+      t: e
+      s: "4"
+      a: nieznana
+      i: 9
+      tx:
+        f: 438.8375
+      rx:
+        f: 431.2375
+        t:
+          - f: "1"
+      e1:
+        - 202
+      e2:
+        - 2029
+o: []
+page: https://mapy73.pl/repeater/SV9K
