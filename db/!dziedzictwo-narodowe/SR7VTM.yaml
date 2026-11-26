@@ -1,0 +1,25 @@
+h:
+  "51539051975":
+    a: 51.519486
+    o: 20.033754
+    p: Tomaszów Mazowiecki
+    e: 0
+    g: 20
+    x:
+      - 2m: 0
+x:
+  2m:
+    - h: "51539051975"
+      u: []
+      d: ""
+      p: 15
+      t: a
+      s: "2"
+      tx:
+        f: 145.65
+      rx:
+        f: 145.05
+      a: nieznana
+      i: 9
+o: []
+page: https://mapy73.pl/repeater/SR7VTM

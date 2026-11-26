@@ -1,0 +1,25 @@
+h:
+  "52254044515":
+    a: 52.233374
+    o: 21.071149
+    p: Warszawa
+    e: 0
+    g: 20
+    x:
+      - 23cm: 0
+x:
+  23cm:
+    - h: "52254044515"
+      u: []
+      d: ""
+      p: 10
+      t: "0"
+      s: "2"
+      tx:
+        f: 1298.3
+      rx:
+        f: 1270.3
+      a: nieznana
+      i: 9
+o: []
+page: https://mapy73.pl/repeater/SR5EH

@@ -1,0 +1,27 @@
+h:
+  "53580052393":
+    a: 53.565694
+    o: 14.829928
+    p: Goleniów
+    e: 0
+    g: 20
+    x:
+      - 2m: 0
+x:
+  2m:
+    - h: "53580052393"
+      u: []
+      d: ""
+      p: 15
+      t: a
+      s: "4"
+      tx:
+        f: 145.28
+      rx:
+        f: 145.28
+        t:
+          - c: "82.5"
+      a: nieznana
+      i: 9
+o: []
+page: https://mapy73.pl/repeater/SR1GL
