@@ -23,8 +23,10 @@ x:
         f: 431.7125
         t:
           - f: "1"
+      e1:
+        - 260
       e2:
-        - 260692
+        - 260006
 o:
   - SQ6RR
 page: https://mapy73.pl/repeater/SR6UWB
