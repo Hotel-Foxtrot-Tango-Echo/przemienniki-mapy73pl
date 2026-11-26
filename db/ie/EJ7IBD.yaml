@@ -1,0 +1,32 @@
+h:
+  "53608001330":
+    a: 53.6182
+    o: -10.1867
+    p: Inishbofin Island
+    e: 0
+    g: 20
+    x:
+      - 70cm: 0
+x:
+  70cm:
+    - h: "53608001330"
+      u: []
+      d: ""
+      p: 40
+      t: e
+      s: "4"
+      a: nieznana
+      i: 9
+      tx:
+        f: 431.15
+      rx:
+        f: 438.75
+        t:
+          - f: "1"
+      e1:
+        - 2723
+      e2:
+        - 2358
+        - 2722
+o: []
+page: https://mapy73.pl/repeater/EJ7IBD
