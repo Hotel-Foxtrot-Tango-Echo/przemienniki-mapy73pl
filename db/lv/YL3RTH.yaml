@@ -1,0 +1,29 @@
+h:
+  "56764097890":
+    a: 56.7406
+    o: 24.3789
+    p: Baldone
+    e: 0
+    g: 20
+    x:
+      - 70cm: 0
+x:
+  70cm:
+    - h: "56764097890"
+      u: []
+      d: ""
+      p: 10
+      t: e
+      s: "4"
+      a: nieznana
+      i: 9
+      tx:
+        f: 438.525
+      rx:
+        f: 430.925
+        t:
+          - f: "1"
+      e1:
+        - 24706
+o: []
+page: https://mapy73.pl/repeater/YL3RTH
