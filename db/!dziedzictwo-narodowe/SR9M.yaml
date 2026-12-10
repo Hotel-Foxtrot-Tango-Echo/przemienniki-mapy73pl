@@ -1,0 +1,27 @@
+h:
+  "50051015856":
+    a: 50.030955
+    o: 20.203561
+    p: Niepołomice
+    e: 209
+    g: 20
+    x:
+      - 2m: 0
+x:
+  2m:
+    - h: "50051015856"
+      u: []
+      d: ""
+      p: 15
+      t: aj
+      s: "3"
+      tx:
+        f: 145.7625
+      rx:
+        f: 145.1625
+        t:
+          - c: "107.2"
+      a: nieznana
+      i: 9
+o: []
+page: https://mapy73.pl/repeater/SR9M
