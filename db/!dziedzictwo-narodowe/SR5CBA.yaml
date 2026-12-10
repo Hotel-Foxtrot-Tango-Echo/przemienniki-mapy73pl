@@ -1,0 +1,28 @@
+h:
+  "52229049181":
+    a: 52.208484
+    o: 21.007806
+    p: Pole Mokotowskie
+    e: 111
+    g: 20
+    x:
+      - 70cm: 0
+x:
+  70cm:
+    - h: "52229049181"
+      u:
+        - https://sq5cba.pl/
+      d: ""
+      p: 15
+      t: a
+      s: "4"
+      tx:
+        f: 438.725
+      rx:
+        f: 431.125
+        t:
+          - c: "127.3"
+      a: Diamond X200N
+      i: 8
+o: []
+page: https://mapy73.pl/repeater/SR5CBA
